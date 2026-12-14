@@ -20,6 +20,7 @@ install-dirs:
 	install -m $(DIRMODE) -d $(REPO)/profiles/base
 	install -m $(DIRMODE) -d $(REPO)/profiles/default/linux/amd64
 	install -m $(DIRMODE) -d /usr/local/sbin
+	install -m $(DIRMODE) -d /usr/sbin
 
 install-files:
 	@echo $(RELEASE) > /etc/hostname
@@ -44,6 +45,7 @@ install-files:
 	install -m $(CONFMODE) var/packages $(REPO)/profiles/default/linux/amd64/packages
 	install -m $(MODE) sbin/create-fstab.sh /usr/local/sbin/create-fstab
 	install -m $(MODE) sbin/create-grub.sh /usr/local/sbin/create-grub
+	install -m $(MODE) sbin/Zlfs-chroot.sh /usr/sbin/Zlfs-chroot
 	ln -sfnv $(REPO)/profiles/default/linux/amd64 /etc/portage/make.profile
 
 install-etc:
