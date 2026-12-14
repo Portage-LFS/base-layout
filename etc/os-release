@@ -1,0 +1,7 @@
+NAME="Zirconium Portage From Scratch"
+VERSION="r13.0-systemd-wip"
+ID=zlfs
+PRETTY_NAME="Zirconium Linux From Scratch r13.0-systemd-wip"
+VERSION_CODENAME="zlfs-portage"
+HOME_URL="https://github.com/zedmatrix/ZirconiumOS/"
+RELEASE_TYPE="development"

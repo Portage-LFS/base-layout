@@ -1,0 +1,4 @@
+DISTRIB_ID="Zirconium Portage Linux From Scratch"
+DISTRIB_RELEASE="r13-systemd-wip"
+DISTRIB_CODENAME="zlfs-portage"
+DISTRIB_DESCRIPTION="Zirconium Portage From Scratch"
